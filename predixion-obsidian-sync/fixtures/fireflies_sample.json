@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tr_001",
+    "title": "Muthoot Finance — KOLLECT Performance Review",
+    "date": "2026-06-24",
+    "duration": 28,
+    "participants": [
+      {"email": "vaibhav@predixion.ai", "name": "Vaibhav"},
+      {"email": "rahul.sharma@muthootfin.com", "name": "Rahul Sharma"}
+    ],
+    "summary": {
+      "overview": "Reviewed KOLLECT recovery performance for May. Recovery rate on the DPD 30-60 bucket improved to 41 percent. Client wants a deeper cut by region for the next review and raised a concern about call drop-offs on long silences.",
+      "action_items": [
+        "Share region-wise recovery breakdown before next review",
+        "Investigate agent behaviour on long silences"
+      ]
+    },
+    "transcript_url": "https://app.fireflies.ai/view/tr_001"
+  },
+  {
+    "id": "tr_002",
+    "title": "SMFG India Credit — Compliance Sync",
+    "date": "2026-06-24",
+    "duration": 35,
+    "participants": [
+      {"email": "vaibhav@predixion.ai", "name": "Vaibhav"},
+      {"email": "anita.rao@smfgindiacredit.com", "name": "Anita Rao"}
+    ],
+    "summary": {
+      "overview": "Walked through the VAPT remediation status. Legal review of the remediation document is still pending. Agreed to circulate a revised SOP once sign-off is in.",
+      "action_items": ["Follow up with legal on VAPT remediation sign-off"]
+    },
+    "transcript_url": "https://app.fireflies.ai/view/tr_002"
+  },
+  {
+    "id": "tr_003",
+    "title": "mPokket — Intro / Discovery",
+    "date": "2026-06-24",
+    "duration": 22,
+    "participants": [
+      {"email": "vaibhav@predixion.ai", "name": "Vaibhav"},
+      {"email": "deepak@mpokket.com", "name": "Deepak Menon"}
+    ],
+    "summary": {
+      "overview": "Discovery call with mPokket on KOLLECT fit for their early-delinquency book. Strong interest, asked for a pilot scope and indicative pricing.",
+      "action_items": ["Send pilot scope note", "Share indicative KOLLECT pricing"]
+    },
+    "transcript_url": "https://app.fireflies.ai/view/tr_003"
+  },
+  {
+    "id": "tr_004",
+    "title": "Unknown participant call",
+    "date": "2026-06-24",
+    "duration": 15,
+    "participants": [
+      {"email": "vaibhav@predixion.ai", "name": "Vaibhav"},
+      {"email": "consultant@gmail.com", "name": "External Consultant"}
+    ],
+    "summary": {
+      "overview": "Call with a participant whose email domain is not in the routing table. Should land in _Unmatched for manual review.",
+      "action_items": ["Manually classify this transcript"]
+    },
+    "transcript_url": "https://app.fireflies.ai/view/tr_004"
+  }
+]

@@ -1,0 +1,22 @@
+# PDFs
+pdf/
+
+# Environment variables (never commit real API keys)
+.env
+predixion-obsidian-sync/.env
+
+# Claude Code
+.claude/
+
+# Mac system files
+.DS_Store
+**/.DS_Store
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Obsidian workspace (personal settings, not needed in repo)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

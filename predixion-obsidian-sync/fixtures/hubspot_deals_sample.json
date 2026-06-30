@@ -1,0 +1,34 @@
+[
+  {
+    "deal_id": "hs_deal_101",
+    "company": "mPokket",
+    "contact_email": "deepak@mpokket.com",
+    "dealstage": "Engaged",
+    "last_activity": "2026-06-20",
+    "note": "Discovery call done. Pilot scope requested."
+  },
+  {
+    "deal_id": "hs_deal_102",
+    "company": "Lighthouse Learning",
+    "contact_email": "ceo@lighthouselearning.in",
+    "dealstage": "Qualified",
+    "last_activity": "2026-06-18",
+    "note": "Positive intro call, awaiting internal budget approval."
+  },
+  {
+    "deal_id": "hs_deal_103",
+    "company": "RapidLoans",
+    "contact_email": "ops@rapidloans.in",
+    "dealstage": "Engaged",
+    "last_activity": "2026-05-20",
+    "note": "No response since proposal sent. Going quiet."
+  },
+  {
+    "deal_id": "hs_deal_104",
+    "company": "EnglishYaari",
+    "contact_email": "founder@englishyaari.com",
+    "dealstage": "Cold",
+    "last_activity": "2026-05-25",
+    "note": "Initial outreach, no reply yet."
+  }
+]

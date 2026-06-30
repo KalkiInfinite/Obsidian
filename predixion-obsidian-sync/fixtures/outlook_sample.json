@@ -1,0 +1,30 @@
+[
+  {
+    "subject": "RE: KOLLECT Performance Review — May 2026",
+    "from": {"emailAddress": {"name": "Rahul Sharma", "address": "rahul.sharma@muthootfin.com"}},
+    "toRecipients": [{"emailAddress": {"address": "vaibhav@predixion.ai"}}],
+    "receivedDateTime": "2026-06-24T14:32:00Z",
+    "bodyPreview": "Thanks for the review today. Please share the region-wise recovery cut by Friday so we can take it to the credit committee."
+  },
+  {
+    "subject": "VAPT remediation — legal status",
+    "from": {"emailAddress": {"name": "Anita Rao", "address": "anita.rao@smfgindiacredit.com"}},
+    "toRecipients": [{"emailAddress": {"address": "vaibhav@predixion.ai"}}],
+    "receivedDateTime": "2026-06-24T11:10:00Z",
+    "bodyPreview": "Legal is reviewing the remediation doc. Expect sign-off early next week. Will revert."
+  },
+  {
+    "subject": "Snapmint — DPD bucket strategy follow-up",
+    "from": {"emailAddress": {"name": "Priya Nair", "address": "priya.nair@snapmint.com"}},
+    "toRecipients": [{"emailAddress": {"address": "vaibhav@predixion.ai"}}],
+    "receivedDateTime": "2026-06-24T09:05:00Z",
+    "bodyPreview": "Sharing the latest DPD bucket numbers ahead of our strategy call. Recovery on 0-30 looks healthy."
+  },
+  {
+    "subject": "Newsletter: BFSI Weekly",
+    "from": {"emailAddress": {"name": "BFSI Weekly", "address": "news@bfsiweekly.com"}},
+    "toRecipients": [{"emailAddress": {"address": "vaibhav@predixion.ai"}}],
+    "receivedDateTime": "2026-06-24T06:00:00Z",
+    "bodyPreview": "This week in BFSI: RBI tightens norms on digital lending recovery practices..."
+  }
+]
